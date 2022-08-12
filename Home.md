@@ -20,6 +20,7 @@ $HOME/.composer/vendor/bin
  php artisan list
 ```
 * 啟動一個 local server
+This command will start a development server at http://localhost:8000:
 ```
 php artisan serve
 ```
