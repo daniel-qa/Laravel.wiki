@@ -1,1 +1,12 @@
-Laravel 使用 Redis
+# Laravel 使用 Redis
+
+在laravel中有 phpredis與 predis兩種可以選擇，
+phpredis 是用 C寫的PHP擴充套件，
+predis 是用PHP寫的，
+
+以效能來說當然是 phpredis 比較好，不過其實兩者速度上沒有差很多
+
+對於使用Laravel來講，可以直接用 composer來安裝predis，可以說是相當方便:
+```
+$ composer require predis/predis
+``
