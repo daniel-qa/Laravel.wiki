@@ -19,3 +19,7 @@ $HOME/.composer/vendor/bin
 ```
  php artisan list
 ```
+* 啟動一個 local server
+```
+php artisan serve
+```
