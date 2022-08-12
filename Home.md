@@ -30,7 +30,9 @@ This command will start a development server at http://localhost:8000
 將您的網站伺服器根目錄指向 public 目錄。該目錄下的 index.php 將作為前端控制器，所有的 HTTP 請求將會透過它進入你的應用程式。
 
 * 設定檔
+
  所有 Laravel 框架的設定檔都放置在 config 目錄下
 
 * 目錄權限
-storage 和 bootstrap/cache 目錄中的目錄必須讓你的伺服器有寫入權限，否則 Laravel 就無法執行
+
+ storage 和 bootstrap/cache 目錄中的目錄必須讓你的伺服器有寫入權限，否則 Laravel 就無法執行
