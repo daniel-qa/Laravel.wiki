@@ -4,6 +4,8 @@
 * [Laravel packaged by Bitnami](https://hub.docker.com/r/bitnami/laravel)
 
 * [Laravel 使用 Redis](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8-Redis)
+* [顯示資料](https://laravel.tw/docs/5.2/blade#displaying-data)
+* [Blade 語法]()
 
 * 列出所有artisan命令：
 ```
