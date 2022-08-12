@@ -2,6 +2,9 @@
 * [安裝 Laravel](https://laravel.tw/docs/5.3)
 * [安裝 重點]()
 * [Laravel packaged by Bitnami](https://hub.docker.com/r/bitnami/laravel)
+
+* [Laravel 使用 Redis](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8-Redis)
+
 * 列出所有artisan命令：
 ```
 $ docker-compose exec myapp php artisan list
