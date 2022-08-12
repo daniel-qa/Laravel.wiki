@@ -51,3 +51,11 @@ redis預設有16個資料庫，這邊是各個資料庫的連接設定。
 default/cache中的url都註解掉，這是用一行url的方式設定才需要。
 
 在程式中use Illuminate\Support\Facades\Redis;，會使用預設(default)的資料庫0。
+
+
+## 使用方法:
+```
+use Illuminate\Support\Facades\Redis;
+Redis::set('name', 'Vic');
+Redis::get('name');
+```
