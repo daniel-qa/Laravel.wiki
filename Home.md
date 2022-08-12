@@ -15,3 +15,7 @@ $HOME/.composer/vendor/bin
 ```
 /root/.composer/vendor/bin/laravel new blob
 ```
+* 在專案目錄，可查詢 artisan 指令
+```
+ php artisan list
+```
