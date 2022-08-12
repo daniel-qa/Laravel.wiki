@@ -36,3 +36,12 @@ This command will start a development server at http://localhost:8000
 * 目錄權限
 
  >storage 和 bootstrap/cache 目錄中的目錄必須讓你的伺服器有寫入權限，否則 Laravel 就無法執行
+
+* Nginx
+
+若你使用的是 Nginx，在網站設定檔中使用以下的指令，會重導所有的請求給 index.php 前端控制器：
+```
+location / {
+    try_files $uri $uri/ /index.php?$query_string;
+}
+```
