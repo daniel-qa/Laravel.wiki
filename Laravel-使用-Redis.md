@@ -43,3 +43,11 @@ $ composer require predis/predis
 
     ],
 ```
+
+redis預設有16個資料庫，這邊是各個資料庫的連接設定。
+
+要使用predis，要記得把env file中的REDIS_CLIENT改成predis。
+
+default/cache中的url都註解掉，這是用一行url的方式設定才需要。
+
+在程式中use Illuminate\Support\Facades\Redis;，會使用預設(default)的資料庫0。
