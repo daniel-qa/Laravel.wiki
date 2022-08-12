@@ -6,7 +6,7 @@ predis 是用PHP寫的，
 
 以效能來說當然是 phpredis 比較好，不過其實兩者速度上沒有差很多
 
-對於使用Laravel來講，可以直接用 composer來安裝predis，可以說是相當方便:
+對於使用Laravel來講，可以直接用 composer來安裝 predis，可以說是相當方便:
 ```
 $ composer require predis/predis
 ```
