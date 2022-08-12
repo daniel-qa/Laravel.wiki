@@ -28,3 +28,6 @@ This command will start a development server at http://localhost:8000
 * 設定 Public 目錄
 
 將您的網站伺服器根目錄指向 public 目錄。該目錄下的 index.php 將作為前端控制器，所有的 HTTP 請求將會透過它進入你的應用程式。
+
+* 設定檔
+ 所有 Laravel 框架的設定檔都放置在 config 目錄下
