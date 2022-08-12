@@ -11,3 +11,7 @@ $ docker-compose exec myapp php artisan list
 $HOME/.composer/vendor/bin
 ```
 
+* 開新 laravel 專案
+```
+/root/.composer/vendor/bin/laravel new blob
+```
