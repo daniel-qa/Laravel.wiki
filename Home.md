@@ -6,4 +6,8 @@
 ```
 $ docker-compose exec myapp php artisan list
 ```
+* laravel 環境變數設定
+```
+$HOME/.composer/vendor/bin
+```
 
