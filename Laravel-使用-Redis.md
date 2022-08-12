@@ -9,4 +9,4 @@ predis 是用PHP寫的，
 對於使用Laravel來講，可以直接用 composer來安裝predis，可以說是相當方便:
 ```
 $ composer require predis/predis
-``
+```
