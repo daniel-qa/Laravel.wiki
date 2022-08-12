@@ -11,5 +11,5 @@ Blade 視圖檔案使用 .blade.php 做為副檔名，且通常儲存於 resourc
 
 [顯示資料](https://laravel.tw/docs/5.2/blade#displaying-data)
 ```
-
+目前的 UNIX 時間戳記為 {{ time() }}。
 ```
