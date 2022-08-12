@@ -1,3 +1,5 @@
+https://vocus.cc/article/625ba2bdfd89780001a72207
+
 # Laravel 使用 Redis
 
 在laravel中有 phpredis與 predis兩種可以選擇，
