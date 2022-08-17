@@ -1,6 +1,6 @@
 
 * [安裝 Laravel](https://laravel.tw/docs/5.3)
-* [安裝 重點]()
+* [安裝 重點](https://github.com/daniel-qa/Laravel/wiki/%E5%AE%89%E8%A3%9D-%E9%87%8D%E9%BB%9E)
 * [Laravel packaged by Bitnami](https://hub.docker.com/r/bitnami/laravel)
 
 * [Laravel 使用 Redis](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8-Redis)
