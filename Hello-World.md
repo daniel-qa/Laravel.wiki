@@ -64,3 +64,15 @@ Route::get('/hello-world', function () {
     </body>
 </html>
 ```
+
+這結構非常簡單，只是單純的 HTML 檔案而已。為了容易區分這裡多加了幾個驚嘆號！
+
+然後，我們把剛剛回傳字串的部分，稍做修改：
+```
+Route::get('/hello-world', function () {
+    return view('hello_world');
+});
+```
+現在連線 http://127.0.0.1/hello-world ，看到的就是有三個驚嘆號的 Hello world 了！！！
+
+今天有關路徑，回傳和畫面的教學就到這裡囉！各位明天見！
