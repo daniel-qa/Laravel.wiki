@@ -43,5 +43,4 @@ Laravel 的 routes 裡面，是可以接受純文字回傳的！所以我們用�
 Route::get('/hello-world', function () {
     return 'Hello world!';
 });
-
 ```
