@@ -30,3 +30,7 @@ Route::get('/', function () {
     return view('welcome');
 });
 ```
+我們在檔案後面，加上
+```
+Route::get('/hello-world');
+```
