@@ -50,7 +50,7 @@ Route::get('/hello-world', function () {
 
 所以！我們要設計畫面了！
 
-首先我們建立 resources/views/hello_world.blade.php
+首先我們建立 **resources/views/hello_world.blade.php**
 
 ```
 <!DOCTYPE html>
