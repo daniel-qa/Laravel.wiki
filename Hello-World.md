@@ -44,3 +44,23 @@ Route::get('/hello-world', function () {
     return 'Hello world!';
 });
 ```
+## 設計畫面
+
+雖然看到文字很棒，但是只有純文字的畫面，怎麼能讓我們滿意呢？
+
+所以！我們要設計畫面了！
+
+首先我們建立 resources/views/hello_world.blade.php
+
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Hello world!!!</title>
+    </head>
+    <body>
+      Hello World!!!
+    </body>
+</html>
+```
