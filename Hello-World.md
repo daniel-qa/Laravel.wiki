@@ -11,3 +11,22 @@ http://127.0.0.1/hello-world
 進入 routes 資料夾
 
 網頁相關的路徑預設放在 **web.php**
+
+```
+<?php
+
+/*
+|--------------------------------------------------------------------------
+| Web Routes
+|--------------------------------------------------------------------------
+|
+| Here is where you can register web routes for your application. These
+| routes are loaded by the RouteServiceProvider within a group which
+| contains the "web" middleware group. Now create something great!
+|
+*/
+
+Route::get('/', function () {
+    return view('welcome');
+});
+```
