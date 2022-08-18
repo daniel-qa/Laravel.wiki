@@ -34,3 +34,14 @@ Route::get('/', function () {
 ```
 Route::get('/hello-world');
 ```
+確實有畫面，但是好像跟我們預期的不太一樣耶！
+
+我們現在就來做事情：回傳「Hello world!」字串！
+
+Laravel 的 routes 裡面，是可以接受純文字回傳的！所以我們用匿名函式的方式來回傳字串
+```
+Route::get('/hello-world', function () {
+    return 'Hello world!';
+});
+
+```
