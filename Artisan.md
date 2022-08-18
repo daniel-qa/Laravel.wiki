@@ -18,3 +18,7 @@ Description：指令名稱的描述
 Usage：指令用法
 Options：指令會用到的參數跟選項
 ```
+* 查版本
+```
+php artisan --version
+```
