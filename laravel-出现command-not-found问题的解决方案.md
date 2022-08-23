@@ -35,3 +35,7 @@ source ~/.bashrc
 关闭终端输入laravel new blog
 
 可行。
+
+# 完整安裝
+
+https://getcomposer.org/doc/00-intro.md
