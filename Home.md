@@ -59,3 +59,19 @@ $ mkdir ~/myapp && cd ~/myapp
 $ curl -LO https://raw.githubusercontent.com/bitnami/containers/main/bitnami/laravel/docker-compose.yml
 $ docker-compose up
 ```
+
+### 寫入權限
+
+```
+file_put_contents(/usr/share/nginx/html/blog/storage/framework/sessions/8EsRlZfggts8KOiPPGx9RSfP85QRjZIJv0myqaqT): failed to open stream: Permission denied
+
+/usr/share/nginx/html/blog/storage/logs
+/usr/share/nginx/html/blog/storage/framework/sessions
+/usr/share/nginx/html/blog/storage/framework/sessions/
+
+file_put_contents(/usr/share/nginx/html/blog/storage/framework/sessions/8EsRlZfggts8KOiPPGx9RSfP85QRjZIJv0myqaqT): failed to open stream: Permission denied
+
+/usr/share/nginx/html/blog/storage/logs
+/usr/share/nginx/html/blog/storage/framework/sessions
+/usr/share/nginx/html/blog/storage/framework/sessions/
+```
