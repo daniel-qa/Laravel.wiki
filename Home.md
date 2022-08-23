@@ -71,7 +71,9 @@ file_put_contents(/usr/share/nginx/html/blog/storage/framework/sessions/8EsRlZfg
 
 file_put_contents(/usr/share/nginx/html/blog/storage/framework/sessions/8EsRlZfggts8KOiPPGx9RSfP85QRjZIJv0myqaqT): failed to open stream: Permission denied
 
+chmod 777 下面的目錄
+
 /usr/share/nginx/html/blog/storage/logs
-/usr/share/nginx/html/blog/storage/framework/sessions
+/usr/share/nginx/html/blog/storage/framework/views/
 /usr/share/nginx/html/blog/storage/framework/sessions/
 ```
