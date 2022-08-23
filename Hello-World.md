@@ -1,12 +1,13 @@
 https://ithelp.ithome.com.tw/articles/10213865
 
+## 新增一個頁面
 * ..routes/web.php 中，加入下列設定
 ```
 Route::get('/hello-world', function () {
     return view('hello_world');
 });
 ```
-指向 **resources/views/hello_world.blade.php **
+指向 **resources/views/hello_world.blade.php**
 
 ***
 
