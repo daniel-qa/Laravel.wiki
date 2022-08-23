@@ -1,7 +1,7 @@
 
 * [安裝 Laravel](https://laravel.tw/docs/5.3)
 * [安裝 重點](https://github.com/daniel-qa/Laravel/wiki/%E5%AE%89%E8%A3%9D-%E9%87%8D%E9%BB%9E)
-* [Laravel packaged by Bitnami](https://hub.docker.com/r/bitnami/laravel)
+
 ```
 $ mkdir ~/myapp && cd ~/myapp
 $ curl -LO https://raw.githubusercontent.com/bitnami/containers/main/bitnami/laravel/docker-compose.yml
@@ -55,3 +55,8 @@ location / {
     try_files $uri $uri/ /index.php?$query_string;
 }
 ```
+
+
+***
+## 參考
+* [Laravel packaged by Bitnami](https://hub.docker.com/r/bitnami/laravel)
