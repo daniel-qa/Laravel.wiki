@@ -1,5 +1,15 @@
 https://ithelp.ithome.com.tw/articles/10213865
 
+* ..routes/web.php 中，加入下列設定
+```
+Route::get('/hello-world', function () {
+    return view('hello_world');
+});
+```
+指向 **resources/views/hello_world.blade.php **
+
+***
+
 * 設置路徑
 
 那我們就用 /hello-world 這個路徑好了！
