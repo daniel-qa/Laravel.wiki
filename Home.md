@@ -1,5 +1,3 @@
-
-* [安裝 Laravel](https://laravel.tw/docs/5.3)
 * [安裝 重點](https://github.com/daniel-qa/Laravel/wiki/%E5%AE%89%E8%A3%9D-%E9%87%8D%E9%BB%9E)
 
 
