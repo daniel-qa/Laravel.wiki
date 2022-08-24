@@ -67,9 +67,5 @@ php -r "if (hash_file('sha384', 'composer-setup.php') === '55ce33d7678c5a6110855
 ```
 sudo php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=composer
 ```
-官方的
-```
-php composer-setup.php
-```
 
 
