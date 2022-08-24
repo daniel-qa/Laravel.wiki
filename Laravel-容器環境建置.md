@@ -1,3 +1,11 @@
+* 安裝順序
+
+php + composer
+
+nginx + larvel
+
+
+***
 
 * 安裝 Laravel 7
 
