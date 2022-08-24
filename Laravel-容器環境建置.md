@@ -5,4 +5,4 @@
 
 * nginx 
  
-  配置  ( 9000 port 或 socket )
+  - 配置  ( 9000 port 或 socket )
