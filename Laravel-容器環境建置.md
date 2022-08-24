@@ -49,10 +49,13 @@ https://github.com/docker-library/docs/tree/master/php
 
 ***
 ## Composer 安裝
+
+https://www.kjnotes.com/devtools/88
+
 * 下載與安裝Composer，及將Composer設定為全域可執行的指令
 > * Step 1：從Composer官網下載Composer安裝檔至tmp目錄。
 ```
-php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php -r "copy('https://getcomposer.org/installer', '/tmp/composer-setup.php');" 
 ```
 > * Step 2：使用官方提供的SHA-384簽章來驗證剛剛下載好的Composer安裝檔。
 ```
