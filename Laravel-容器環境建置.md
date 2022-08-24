@@ -60,6 +60,11 @@ php -r "if (hash_file('sha384', 'composer-setup.php') === '55ce33d7678c5a6110855
 ```
 > * Step 3：接著可以來安裝Composer  
 >  為了可以讓Composer可以在全域環境中使用，所以要將Composer安裝至『usr/local/bin』目錄，以及需要將Composer重新命名為『composer』
+
+```
+sudo php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=composer
+```
+官方的
 ```
 php composer-setup.php
 ```
