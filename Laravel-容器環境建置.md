@@ -49,9 +49,13 @@ https://github.com/docker-library/docs/tree/master/php
 
 ***
 ## Composer 安裝
-* 下載 composer.phar
+* 下載與安裝Composer，及將Composer設定為全域可執行的指令
+> * Step 1：從Composer官網下載Composer安裝檔至tmp目錄。
 ```
-wget https://raw.githubusercontent.com/composer/getcomposer.org/76a7060ccb93902cd7576b67264ad91c8a2700e2/web/installer -O - -q | php -- --quiet
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 ```
-
-https://getcomposer.org/doc/faqs/how-to-install-composer-programmatically.md
+> * Step 2：使用官方提供的SHA-384簽章來驗證剛剛下載好的Composer安裝檔。
+```
+php -r "if (hash_file('sha384', 'composer-setup.php') === '55ce33d7678c5a611085589f1f3ddf8b3c52d662cd01d4ba75c0ee0459970c2200a51f492d557530c71c15d8dba01eae') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+php composer-setup.php
+```
