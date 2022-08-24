@@ -74,5 +74,9 @@ sudo php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=compose
 
 ***
 ## nginx 容器環境安裝
-
+* command cli
+```
+sudo apt-get install nginx -y
+nginx
+```
 
