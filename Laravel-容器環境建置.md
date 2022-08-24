@@ -49,6 +49,10 @@ https://github.com/docker-library/docs/tree/master/php
 
 ***
 ## Composer 安裝
+> * 精簡版
+```
+RUN curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+```
 
 https://www.kjnotes.com/devtools/88
 
