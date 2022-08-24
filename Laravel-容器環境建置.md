@@ -1,0 +1,8 @@
+
+* 安裝 Laravel 7
+
+* PHP >= 7.2.5 ( 使用 php 7.4)
+
+* nginx 
+ 
+  配置  ( 9000 port 或 socket )
