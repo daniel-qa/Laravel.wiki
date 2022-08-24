@@ -6,7 +6,7 @@ nginx + larvel
 
 ***
 
- - [安裝 Composer](
+ - [安裝 Composer](https://getcomposer.org/doc/00-intro.md#downloading-the-composer-executable)
  - [Composer 安裝 laravel]
 
 
