@@ -45,3 +45,7 @@ RUN pecl install redis-5.1.1 \
 	&& docker-php-ext-enable redis xdebug
 ```
 https://github.com/docker-library/docs/tree/master/php
+
+
+***
+## composer 安裝
