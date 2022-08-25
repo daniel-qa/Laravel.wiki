@@ -29,8 +29,10 @@ pid /usr/local/webserver/nginx/logs/nginx.pid
 ```
 
 ## 二、php 的权限配置
-同样的，php 的运行方式也是由主进程 root 运行，在子进程池 (pool) 里面配置由 www 用户执行，具体配置在 php 根目录下的 etc\php-fpm.conf 下，添加两行：
+同样的，php 的运行方式也是**由主进程 root 运行**，在**子进程池 (pool) 里面配置由 www 用户执行**，**具体配置在 php 根目录下的 etc\php-fpm.conf 下**，添加两行：
+```
 user = www
 group = www
+```
 即可，同样用 ps aux | grep php 可以查看进程使用的用户身份：
 
