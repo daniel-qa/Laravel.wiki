@@ -83,4 +83,7 @@ sudo php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=compose
 sudo apt-get install nginx -y
 nginx
 ```
-
+### Nginx 設定
+```
+/etc/nginx/conf.d/default.conf
+```
