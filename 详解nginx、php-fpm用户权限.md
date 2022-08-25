@@ -15,3 +15,6 @@ PHP 的运行框架通常都是结合 Nginx 组成 LNMP 或者结合 Apache 组�
 
 我们可以看到 Nginx 的配置文件 nginix.conf 里面划分的运行权限就是配置到了 www 用户下，因此 Nginx 的子进程也是由 www 用户执行，可以通过 ps aux | grep nginx 来查看：
 
+可以看到 nginx 的主进程是 **root**，其余子进程均是 **www** 的用户
+
+
