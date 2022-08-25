@@ -3,7 +3,7 @@ https://learnku.com/articles/67785
 # 详解nginx、php-fpm用户权限
 
 **通常情况下，我们运行 web 应用的服务器有 CentOS、Ubuntu、Debian 等等的 Linux 发行版本。这时候，构成服务架构所必须的 Nginx、php 和 MySQL 等应用的权限控制就显得非常重要，各个服务对代码目录的权限要求各不相同，缺少某些权限会造成服务无法读写或运行的错误，降低了权限要求又会存在被入侵修改的隐患。这里我们就来总结一下 nginx、php-fpm 和 mysql 等等这些服务的权限划分。
-一、web 服务器 Nginx 权限
+## 一、web 服务器 Nginx 权限
 PHP 的运行框架通常都是结合 Nginx 组成 LNMP 或者结合 Apache 组成 LAMP 的架构，这里用 Nginx 作为例子讲述一下 Nginx 服务运行所需要的权限。
 我们知道，Nginx 本身不能解析 PHP 的语法，所以 Nginx 对于静态文件 (如 HTML 等) 会直接解析返回结果，但是对于 PHP 的文件，Nginx 会转交给 PHP 的解释器 php-fpm 进行处理，处理完后再返回响应给客户端浏览器。
 因此，我们代码目录下需要统一 Nginx 和 php 的服务所需权限。**
@@ -27,4 +27,10 @@ error_log logs/nginx_error.log error;
 
 pid /usr/local/webserver/nginx/logs/nginx.pid
 ```
+
+## 二、php 的权限配置
+同样的，php 的运行方式也是由主进程 root 运行，在子进程池 (pool) 里面配置由 www 用户执行，具体配置在 php 根目录下的 etc\php-fpm.conf 下，添加两行：
+user = www
+group = www
+即可，同样用 ps aux | grep php 可以查看进程使用的用户身份：
 
