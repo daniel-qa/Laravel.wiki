@@ -17,4 +17,14 @@ PHP 的运行框架通常都是结合 Nginx 组成 LNMP 或者结合 Apache 组�
 
 可以看到 nginx 的主进程是 **root**，其余子进程均是 **www** 的用户
 
+nginx.conf 的配置：
+
+```
+user www www;
+work_process 8;
+
+error_log logs/nginx_error.log error;
+
+pid /usr/local/webserver/nginx/logs/nginx.pid
+```
 
