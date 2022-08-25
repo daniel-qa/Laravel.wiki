@@ -46,6 +46,10 @@ RUN pecl install redis-5.1.1 \
 ```
 https://github.com/docker-library/docs/tree/master/php
 
+### php.ini
+```
+/usr/local/etc/php/php.ini
+```
 
 ***
 ## Composer 安裝
