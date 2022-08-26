@@ -91,3 +91,8 @@ nginx
 或是 
 /etc/nginx/sites-available/default.conf
 ```
+* 檢查設定檔
+
+```
+nginx -t
+```
