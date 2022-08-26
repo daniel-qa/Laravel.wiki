@@ -96,3 +96,9 @@ nginx
 ```
 nginx -t
 ```
+
+***
+啟動容器指令
+```
+docker run --name php-lara -v D:\Docker\php-laravel\www:/var/www -v D:\Docker\php-laravel\default.conf:/etc/nginx/sites-available/default -p 880:80 -d  php-lara:v1
+```
