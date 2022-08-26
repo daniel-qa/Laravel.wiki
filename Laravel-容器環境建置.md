@@ -86,6 +86,9 @@ nginx
 ### Nginx 設定
 
 * defautl.conf 位置
+
+[default.conf](https://github.com/daniel-qa/nginx/blob/main/php_config/defaut.conf)
+
 ```
 /etc/nginx/conf.d/default.conf
 或是 
