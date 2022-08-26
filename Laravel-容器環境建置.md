@@ -51,6 +51,13 @@ https://github.com/docker-library/docs/tree/master/php
 /usr/local/etc/php/php.ini
 ```
 
+### 設定 tcp socket
+要打開 tcp socket ，要先設定 [www.conf](http://www.conf/)
+/usr/local/etc/php-fpm.d/[www.conf](http://www.conf/)
+
+ listen = 127.0.0.1:9000  # 預設
+# listen = /run/php/php7.4-fpm.sock
+
 ***
 ## Composer 安裝
 > * 精簡版
