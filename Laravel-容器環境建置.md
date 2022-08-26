@@ -85,5 +85,10 @@ nginx
 ```
 ### Nginx 設定
 ```
+defautl.conf
+
 /etc/nginx/conf.d/default.conf
+或是 
+/etc/nginx/sites-available/default.conf
+
 ```
