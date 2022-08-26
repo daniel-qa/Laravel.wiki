@@ -84,11 +84,10 @@ sudo apt-get install nginx -y
 nginx
 ```
 ### Nginx 設定
-```
-defautl.conf
 
+* defautl.conf 位置
+```
 /etc/nginx/conf.d/default.conf
 或是 
 /etc/nginx/sites-available/default.conf
-
 ```
