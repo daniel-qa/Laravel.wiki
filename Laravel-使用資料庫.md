@@ -59,3 +59,22 @@ $results = DB::select('select * from users where id = ?', array(1));
 $json_pretty = json_encode($results, JSON_PRETTY_PRINT);
 echo "<pre>".$json_pretty."<pre/>";
 ```
+輸出:
+```
+[
+    {
+        "id": 1,
+        "habook": "15xxxxxx",
+        "client_id": null,
+        "client_user": null,
+        "email": "rice@xxx.com.tw",
+        "name": "Rice",
+        "thumbnail": "rice.jpg",
+        "remember_token": "xxxxxxxxxxxxxx",
+        "group_channel_id": 130,
+        "created_at": "2018-06-01 19:53:56",
+        "updated_at": "2022-05-11 14:57:19",
+        "notification_count": 41
+    }
+]
+```
