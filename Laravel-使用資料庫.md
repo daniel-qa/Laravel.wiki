@@ -47,4 +47,8 @@ config/database.php
 
 ## [資料庫操作](https://laravel.tw/docs/4.2/database#running-queries)
 一但完成資料庫連線設定後，即可使用 DB 類別進行資料庫操作。
-
+### 查詢操作
+```
+$results = DB::select('select * from users where id = ?', array(1));
+```
+方法 select 總是回傳陣列值。
