@@ -78,3 +78,8 @@ echo "<pre>".$json_pretty."<pre/>";
     }
 ]
 ```
+### 修改操作
+```
+$result = DB::update('update scores set comment = "Best" where id = ?', array(5));
+
+```
