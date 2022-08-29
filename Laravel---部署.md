@@ -35,3 +35,7 @@ sudo vim /etc/php-fpm.d/www.conf
 chmod -R 777 ../專案目錄/storage/
 ```
 
+* 設置專案 .env  (為隱藏檔，在專案目錄直接 nano )
+```
+nano ../專案目錄/.env
+```
