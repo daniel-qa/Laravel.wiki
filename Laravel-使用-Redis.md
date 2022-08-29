@@ -65,3 +65,8 @@ $ get laravel_database_${your_key}。
 ```
 Redis::get('name');
 ```
+顯示就直接 echo
+```
+$name = Redis::get('name');
+echo $name;
+```
