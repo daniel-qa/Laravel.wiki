@@ -31,3 +31,7 @@ use Illuminate\Support\Facades\Redis;
 Redis::set('name', 'Vic');
 Redis::get('name');
 ```
+
+Laravel預設使用檔案(file)儲存快取(cache)，
+要改用redis，請把 env file中的 CACHE_DRIVER 從原本的 **file 改為 redis**，
+session也是同理(SESSION_DRIVER=file)。
