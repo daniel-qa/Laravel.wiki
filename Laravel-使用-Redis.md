@@ -42,3 +42,6 @@ SESSION_DRIVER=redis
 SESSION_LIFETIME=120
 QUEUE_DRIVER=redis
 ```
+* 可以看到redis connection 是設定 cache，也就是使用 config/database.php 中 redis 的cache設定，database 1，
+  
+  也就是說Cache::get('xxx')，其實是從redis db 1拿資料。
