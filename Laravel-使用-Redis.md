@@ -55,3 +55,8 @@ $ select 0   //選擇資料庫0
 $ keys *     //列出所有keys
 $ get laravel_database_name  //取得key value
 ```
+
+laravel_database_後面的string才是在laravel中set的key name，也就是說透過redis-cli要取得key的值，要使用這個格式:
+```
+$ get laravel_database_${your_key}。
+```
