@@ -73,6 +73,20 @@ Blade 視圖檔案使用 .blade.php 做為副檔名，且通常儲存於 resourc
 
 
 [顯示資料](https://laravel.tw/docs/5.2/blade#displaying-data)
+
+你可以使用「大」括號包住變數以顯示傳遞至 Blade 視圖的資料。舉例而言，就像以下的路由設定：
+```
+Route::get('greeting', function () {
+    return view('welcome', ['name' => 'Samantha']);
+});
+```
+你可以像這樣顯示 name 變數的內容：
+```
+Hello, {{ $name }}.
+```
+當然，也不是一定只能顯示傳遞至視圖的變數內容。你也可以顯示 PHP 函式的結果。
+
+實際上，你可以放置任何你需要的 PHP 程式碼到 Blade 顯示語法裡面：
 ```
 目前的 UNIX 時間戳記為 {{ time() }}。
 ```
