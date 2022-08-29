@@ -60,3 +60,8 @@ laravel_database_後面的string才是在laravel中set的key name，也就是說
 ```
 $ get laravel_database_${your_key}。
 ```
+
+若是從laravel程式中要取出value直接這樣寫就可以了: 
+```
+Redis::get('name');
+```
