@@ -58,5 +58,4 @@ $results = DB::select('select * from users where id = ?', array(1));
 $results = DB::select('select * from users where id = ?', array(1));
 $json_pretty = json_encode($results, JSON_PRETTY_PRINT);
 echo "<pre>".$json_pretty."<pre/>";
-?>
 ```
