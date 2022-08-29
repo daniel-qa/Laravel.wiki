@@ -25,13 +25,6 @@ use Illuminate\Support\Facades\Redis;
 ```
 會使用預設(default)的資料庫0。
 
-## 使用方法:
-```
-use Illuminate\Support\Facades\Redis;
-Redis::set('name', 'Vic');
-Redis::get('name');
-```
-
 * Laravel預設使用檔案(file)儲存快取(cache)，
 要改用 redis，請把 env file中的 **CACHE_DRIVER** 從原本的 **file 改為 redis**，
 session也是同理(SESSION_DRIVER=file)。
@@ -45,3 +38,20 @@ QUEUE_DRIVER=redis
 * 可以看到redis connection 是設定 cache，也就是使用 config/database.php 中 redis 的cache設定，database 1，
   
   也就是說Cache::get('xxx')，其實是從redis db 1拿資料。
+
+
+
+## 使用方法:
+```
+use Illuminate\Support\Facades\Redis;
+Redis::set('name', 'Vic');
+Redis::get('name');
+```
+假設程式中已經有先Redis::set('name', 'Vic');
+為了debug想從redis-cli取出name的value:
+```
+$ redis-cli
+$ select 0   //選擇資料庫0
+$ keys *     //列出所有keys
+$ get laravel_database_name  //取得key value
+```
