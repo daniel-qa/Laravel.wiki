@@ -30,5 +30,8 @@ listen = /var/run/php/php7.4-fpm.sock
 sudo vim /etc/php-fpm.d/www.conf
 ```
 
-
+* 設置 log 權限
+```
+chmod -R 777 ../專案目錄/storage/
+```
 
