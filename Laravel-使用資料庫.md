@@ -19,7 +19,6 @@ config/database.php
 不要去動它。只改env就好。
 ***
 # [讀取 / 寫入 連線](https://laravel.tw/docs/4.2/database#read-write-connections)
-```
 有時候您會需要使用一個資料庫進行查詢操作，另一個資料庫負責新增、修改和刪除操作。Laravel 使這件事變得輕而易舉，且會自動使用適當的連線，不論您是使用原生查詢、query builder 或是 Eloquent ORM。
 
 要了解如何設定 讀取 / 寫入 連線，請看以下範例：
