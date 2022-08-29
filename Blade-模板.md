@@ -42,6 +42,7 @@ Blade 視圖檔案使用 .blade.php 做為副檔名，且通常儲存於 resourc
 讓我們來定義一個繼承此佈局的子頁面。
 
 ##　繼承頁面佈局
+
 你可以使用 Blade 的 @extends 指令指定子頁面應該「繼承」哪一個佈局。
 
 當視圖 @extends Blade 的佈局之後，
