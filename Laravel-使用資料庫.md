@@ -83,3 +83,4 @@ echo "<pre>".$json_pretty."<pre/>";
 $result = DB::update('update scores set comment = "Best" where id = ?', array(5));
 
 ```
+回傳:0 ，代表成功
