@@ -52,3 +52,11 @@ config/database.php
 $results = DB::select('select * from users where id = ?', array(1));
 ```
 方法 select 總是回傳陣列值。
+
+# 查詢並印出回傳值
+```
+$results = DB::select('select * from users where id = ?', array(1));
+$json_pretty = json_encode($results, JSON_PRETTY_PRINT);
+echo "<pre>".$json_pretty."<pre/>";
+?>
+```
