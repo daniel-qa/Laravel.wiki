@@ -15,3 +15,17 @@ Route::get('/', function () {
 /* 可使用第三個參數自定義狀態碼(預設為302) */
 Route::redirect('/here', '/there', 301);
 ```
+
+##路由處理
+除了回傳 view 之外，也可以使用字串傳遞 controller 名稱與方法：
+```
+/* 需使用 controller 的 namespace */
+use App\Http\Controllers\UserController;
+
+Route::get('/user', [UserController::class, 'index']);
+```
+```
+/* controller 名稱空間與 method 名稱使用 @ 隔開 */
+Route::get('/user', 'App\Http\Controllers\UserController@index');
+```
+上面兩種語法結果相同，只差在是否使用名稱空間，注意第二種語法需將 controller 的名稱空間輸入完整，否則 Laravel 會找不到目標。
