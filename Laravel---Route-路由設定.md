@@ -51,4 +51,4 @@ Route::get('/user/profile', function () {
 route('profile')
 /* 傳遞參數給 route() */
 route('profile', ['id' => 1])
-``
+```
