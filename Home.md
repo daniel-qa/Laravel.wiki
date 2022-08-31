@@ -3,6 +3,13 @@
 * 增進效能的方式
    - [路由緩存](https://github.com/daniel-qa/Laravel/wiki/Routing#route-caching)
 
+* Deubg Mode
+ - Enable Debug
+- config/app.php 
+```
+'debug' => env('APP_DEBUG', true),
+```
+
 
 * [Laravel 使用 Redis](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8-Redis)
 * [Laravel 使用資料庫](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8%E8%B3%87%E6%96%99%E5%BA%AB)
