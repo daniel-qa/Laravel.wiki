@@ -32,10 +32,11 @@ Route::get('/user', 'App\Http\Controllers\UserController@index');
 
 ## 路由參數
 如果你定義的路由有參數，也能用以下的語法將參數傳入匿名函式：
-
+```
 Route::get('/user/{id}/profile', function ($id) {
     /* 參數 id 將被傳入 */
 })
 /* 在參數的後面加上 ? 可使參數變成選用，這種情況下也需定義預設值給路由 */
 Route::get('/user/{id?}/profile', function ($id = 1) {
 })
+```
