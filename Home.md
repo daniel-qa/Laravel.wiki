@@ -5,6 +5,7 @@
 
 * Deubg Mode
  - Enable Debug
+
  config/app.php 
 ```
 'debug' => env('APP_DEBUG', true),
