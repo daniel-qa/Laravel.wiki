@@ -1,7 +1,7 @@
 * [安裝 重點](https://github.com/daniel-qa/Laravel/wiki/%E5%AE%89%E8%A3%9D-%E9%87%8D%E9%BB%9E)
 
 * 增進效能的方式
-   - 路由緩存
+   - [路由緩存](https://github.com/daniel-qa/Laravel/wiki/Routing#route-caching)
 
 
 * [Laravel 使用 Redis](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8-Redis)
