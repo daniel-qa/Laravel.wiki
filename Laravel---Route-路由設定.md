@@ -16,7 +16,7 @@ Route::get('/', function () {
 Route::redirect('/here', '/there', 301);
 ```
 
-##路由處理
+## 路由處理
 除了回傳 view 之外，也可以使用字串傳遞 controller 名稱與方法：
 ```
 /* 需使用 controller 的 namespace */
