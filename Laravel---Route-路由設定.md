@@ -52,3 +52,12 @@ route('profile')
 /* 傳遞參數給 route() */
 route('profile', ['id' => 1])
 ```
+## 路由前綴
+若有路由共用一組路徑名稱，可使用 prefix() 進行設定：
+```
+/* 範例中代表請求路徑需符合 admin/users 才會匹配路由 */
+Route::prefix('admin')->group(function () {
+    Route::get('/users', function () {
+    });
+});
+```
