@@ -40,3 +40,15 @@ Route::get('/user/{id}/profile', function ($id) {
 Route::get('/user/{id?}/profile', function ($id = 1) {
 })
 ```
+
+## 路由名稱
+在專案其他地方要引用路由時，可先替路由命名，就可以使用 route() 引用路由：
+```
+/* 在路由後方使用 name 替路由命名 */
+Route::get('/user/profile', function () {
+})->name('profile');
+/* 使用 route() 引用路由 */
+route('profile')
+/* 傳遞參數給 route() */
+route('profile', ['id' => 1])
+``
