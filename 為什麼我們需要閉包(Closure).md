@@ -28,7 +28,8 @@ ButtonA.clickButton()
 ButtonA.status = true
 ```
 就必須用規定的函式更改
-
+```
 ButtonA.clickButton()
+```
 這時候，我們就有一個健康的按鈕系統了！
 
