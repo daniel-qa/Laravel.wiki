@@ -1,10 +1,15 @@
 * [安裝 重點](https://github.com/daniel-qa/Laravel/wiki/%E5%AE%89%E8%A3%9D-%E9%87%8D%E9%BB%9E)
 
+* 增進效能的方式
+   - 路由緩存
+
 
 * [Laravel 使用 Redis](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8-Redis)
 * [Laravel 使用資料庫](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8%E8%B3%87%E6%96%99%E5%BA%AB)
 * [顯示資料](https://laravel.tw/docs/5.2/blade#displaying-data)
 * [Blade 語法](https://github.com/daniel-qa/Laravel/wiki/Blade-%E8%AA%9E%E6%B3%95)
+
+
 
 * 列出所有artisan命令：
 ```
