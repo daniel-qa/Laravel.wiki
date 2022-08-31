@@ -29,3 +29,13 @@ Route::get('/user', [UserController::class, 'index']);
 Route::get('/user', 'App\Http\Controllers\UserController@index');
 ```
 上面兩種語法結果相同，只差在是否使用名稱空間，注意第二種語法需將 controller 的名稱空間輸入完整，否則 Laravel 會找不到目標。
+
+## 路由參數
+如果你定義的路由有參數，也能用以下的語法將參數傳入匿名函式：
+
+Route::get('/user/{id}/profile', function ($id) {
+    /* 參數 id 將被傳入 */
+})
+/* 在參數的後面加上 ? 可使參數變成選用，這種情況下也需定義預設值給路由 */
+Route::get('/user/{id?}/profile', function ($id = 1) {
+})
