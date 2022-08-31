@@ -8,6 +8,8 @@ php artisan make:middleware filename
 
 Laravel 預設和新創建的 middleware 都存放在 app/Http/Middleware 裡.
 
+p.s 簡單說，就是先處理，還是後處理
+
 ## Before & After Middleware
 
 * Before Middleware
