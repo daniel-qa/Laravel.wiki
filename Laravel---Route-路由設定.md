@@ -61,3 +61,13 @@ Route::prefix('admin')->group(function () {
     });
 });
 ```
+
+## 路由群組
+若有複數路由共用 middleware、prefix 等等設定可將路由群組化：
+```
+/* 使用 group 將複數路由群組化，範例中兩組 Route::get() 路由將同時套用相同的 middleware 設定 */
+Route::middleware(['first', 'second'])->group(function () {
+    Route::get('/');
+    Route::get('/user/profile');
+});
+```
