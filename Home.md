@@ -3,9 +3,7 @@
 * 增進效能的方式
    - [路由緩存](https://github.com/daniel-qa/Laravel/wiki/Routing#route-caching)
 
-* Deubg Mode
- - Enable Debug
-
+* Enable Debug
  config/app.php 
 ```
 'debug' => env('APP_DEBUG', true),
