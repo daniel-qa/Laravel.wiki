@@ -2,6 +2,7 @@
 
 * 增進效能的方式
    - [路由緩存](https://github.com/daniel-qa/Laravel/wiki/Routing#route-caching)
+   - [優化 Laravel 性能的 17 種方法]()
 
 * Enable Debug
  config/app.php 
