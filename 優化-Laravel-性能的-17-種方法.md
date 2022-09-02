@@ -13,3 +13,20 @@ composer install --prefer-dist --no-dev -o
 此命令允許 Composer 創建用於優化自動加載器和提高性能的目錄。 它只是請求獲取和打包官方發行版，沒有開發依賴項。
 
 注意不要消除任何運行時依賴項。 這可能會危及您網站的性能，甚至導致其崩潰。
+
+***
+## 類別緩存
+將常用加載的類別合併到一個文件，提高運作效率 會生成 bootstrap/cache/compiled.php 和 bootstrap/cache/services.json 兩個檔案
+```
+php artisan optimize --force
+```
+可透過下方指令清除緩存
+```
+php artisan clear-compiled
+```
+## Composer 自動載入緩存
+將 composer PSR-0, PSR-4 緩存成為類別對應表，提高加載效率
+```
+composer dumpautoload -o
+```
+(留意! 在 php artisan optimize –force 就已有包含 composer dumpautoload -o 這個行為)
