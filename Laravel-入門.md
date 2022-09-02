@@ -36,6 +36,7 @@ vendor
 －composer預設的相依性套件資料夾，基本上不會動到
 ```
 ## Laravel 入門 - Route應用與介紹
+https://www.notes-hz.com/post/195
 
 ### Laravel 的 routes 資料夾
 簡單介紹一下這 route資料夾裡面的四支檔案：
