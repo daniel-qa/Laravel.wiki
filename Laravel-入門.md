@@ -35,3 +35,25 @@ routes
 vendor
 －composer預設的相依性套件資料夾，基本上不會動到
 ```
+## Laravel 入門 - Route應用與介紹
+
+### Laravel 的 routes 資料夾
+簡單介紹一下這 route資料夾裡面的四支檔案：
+```
+api.php
+包含RouteServiceProvider放置在api中間件組中的路由。
+
+channels.php
+註冊應用程式支持的所有事件廣播的地方。
+
+console.php
+定義php artisan的指令。
+
+web.php
+文件包含 RouteServiceProvider 放置在 web 中間件組中的路由。大多數的應用，都是以web.php文件定義路由開始的。
+```
+```
+web.php 與 api.php 都是宣告路由，最大的差異是 web.php 比起 api.php 多支持了 CSRF防護、session 以及 cookie 加密，而 api.php 中的路由僅支持無狀態的路由，所以 laravel 官方文件提到了“如果你的應用不提供無狀態的、RESTful 風格的 API，則所有的路由都應該在 web.php 文件中定義。”
+
+基本上本文所有的 route 都宣告在 web.php 當中。
+```
