@@ -60,3 +60,12 @@ web.php 與 api.php 都是宣告路由，最大的差異是 web.php 比起 api.p
 
 基本上本文所有的 route 都宣告在 web.php 當中。
 ```
+### 基本路由宣告
+```
+Route::get('/', function () {
+    return view('welcome');
+});
+```
+路由的宣告很簡單，先宣告你要使用的 http 方法，再帶入兩個參數：一是你要的 url 名稱，二是閉包。
+
+這裡範例中的閉包是回傳一個叫做 welcome 的 view，這個方法在後面文章當中我們會更詳細地說明。
