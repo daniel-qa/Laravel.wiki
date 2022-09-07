@@ -22,11 +22,11 @@ https://www.muouseo.com/article/rpnv3l0vwm.html
 
 因为大多数 PHP 项目都不是计算密集型项目，CPU并不会成为它的性能瓶颈。
 
-针对 Laravel 项目的加速方法
-开启 Opcache
+# 针对 Laravel 项目的加速方法
+> 开启 Opcache
 性能提高十倍
 
-composer 加速
+> composer 加速
 没感觉出效果
 
 事实上这条对所有使用 composer 项目都适用，就是执行 composer dump-autoload -o, 它的主要作用是将通过 PSR0/PSR4 加载的文件转化为 classmap 方式的加载，从而减少少IO次数
