@@ -33,7 +33,7 @@ https://www.muouseo.com/article/rpnv3l0vwm.html
 
 事实上这条对所有使用 composer 项目都适用，就是执行 composer dump-autoload -o, 
 
-它的主要作用是将通过 PSR0/PSR4 加载的文件转化为 classmap 方式的加载，从而减少少IO次数
+它的主要作用是将通过 PSR0/PSR4 加载的文件转化为 classmap 方式的加载，从而减少IO次数
 
 > 执行 Laravel 自带的cache 命令
 
