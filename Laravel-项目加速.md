@@ -43,9 +43,9 @@ https://www.muouseo.com/article/rpnv3l0vwm.html
 ```
 php artisan config:cache
 php artisan route:cache
-```
+
 # 或直接
-```
+
 php artisan optimize # 相当于执行上面两个命令
 ```
 执行这两个命令可以将配置以及路由的解析结果缓存起来
