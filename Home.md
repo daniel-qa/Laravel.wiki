@@ -4,7 +4,7 @@
 * 增進效能的方式
    - [路由緩存](https://github.com/daniel-qa/Laravel/wiki/Routing#route-caching)
    - [優化 Laravel 性能的 17 種方法](https://github.com/daniel-qa/Laravel/wiki/%E5%84%AA%E5%8C%96-Laravel-%E6%80%A7%E8%83%BD%E7%9A%84-17-%E7%A8%AE%E6%96%B9%E6%B3%95)
-   - [Laravel 项目加速]()
+   - [Laravel 项目加速](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E9%A1%B9%E7%9B%AE%E5%8A%A0%E9%80%9F)
 * Enable Debug
  config/app.php 
 ```
