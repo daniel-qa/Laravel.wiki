@@ -10,7 +10,9 @@ https://www.muouseo.com/article/rpnv3l0vwm.html
 
 1、将解析过的文件的结果都缓存起来，下次直接读取，这方面目前已经有了非常成熟的方案，
 
-比如 Xcache, Opcache 等，选择官方的 Opcache就好， 你会发现只要开了 Opcache 并且配置得当， 程序性能马上提升 10 倍是不成问题的
+比如 Xcache, Opcache 等，选择官方的 Opcache就好， 
+
+**你会发现只要开了 Opcache 并且配置得当， 程序性能马上提升 10 倍是不成问题的**
 
 2、减少文件不必要的文件引入，现在大家都用 composer 组织项目，往往会引入很多不必要的类库，导致项目变的臃肿。
 
