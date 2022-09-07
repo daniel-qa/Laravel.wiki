@@ -1,5 +1,5 @@
 * [安裝 重點](https://github.com/daniel-qa/Laravel/wiki/%E5%AE%89%E8%A3%9D-%E9%87%8D%E9%BB%9E)
-
+* [Deployment]
 * 增進效能的方式
    - [路由緩存](https://github.com/daniel-qa/Laravel/wiki/Routing#route-caching)
    - [優化 Laravel 性能的 17 種方法](https://github.com/daniel-qa/Laravel/wiki/%E5%84%AA%E5%8C%96-Laravel-%E6%80%A7%E8%83%BD%E7%9A%84-17-%E7%A8%AE%E6%96%B9%E6%B3%95)
