@@ -24,12 +24,27 @@ https://www.muouseo.com/article/rpnv3l0vwm.html
 
 # 针对 Laravel 项目的加速方法
 > 开启 Opcache
+
 性能提高十倍
 
 > composer 加速
+
 没感觉出效果
 
-事实上这条对所有使用 composer 项目都适用，就是执行 composer dump-autoload -o, 它的主要作用是将通过 PSR0/PSR4 加载的文件转化为 classmap 方式的加载，从而减少少IO次数
+事实上这条对所有使用 composer 项目都适用，就是执行 composer dump-autoload -o, 
 
-执行 Laravel 自带的cache 命令
+它的主要作用是将通过 PSR0/PSR4 加载的文件转化为 classmap 方式的加载，从而减少少IO次数
+
+> 执行 Laravel 自带的cache 命令
+
 性能翻倍
+
+> Laravel 提供了两个预缓存命令：
+```
+php artisan config:cache
+php artisan route:cache
+```
+# 或直接
+```
+php artisan optimize # 相当于执行上面两个命令
+```
