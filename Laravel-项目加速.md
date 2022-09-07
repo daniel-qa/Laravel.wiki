@@ -48,3 +48,4 @@ php artisan route:cache
 ```
 php artisan optimize # 相当于执行上面两个命令
 ```
+执行这两个命令可以将配置以及路由的解析结果缓存起来
