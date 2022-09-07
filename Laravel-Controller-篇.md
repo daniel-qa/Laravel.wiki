@@ -21,3 +21,20 @@ $ php artisan make:controller TestController
 創建一個乾淨的控制器。
 
 接著我們在這個控制器裡面新增一個方法，名為：greet
+
+```
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class TestController extends Controller
+{
+    //
+    public function greet()
+    {
+        echo 'Hello world';
+    }
+}
+```
