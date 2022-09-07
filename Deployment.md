@@ -2,7 +2,7 @@ https://laravel.com/docs/8.x/deployment
 
 # Deployment
 
-##[Server Requirements](https://laravel.com/docs/8.x/deployment#server-requirements)
+## [Server Requirements](https://laravel.com/docs/8.x/deployment#server-requirements)
 
 ```
 PHP >= 7.3
