@@ -14,13 +14,13 @@ Controllers 都存放在 **app/Http/Controllers** 的資料夾中
 
 # 開始使用 Controller
 
-我們可以利用 
+1. 我們可以利用 
 ```
 $ php artisan make:controller TestController 
 ```
 創建一個乾淨的控制器。
 
-接著我們在這個控制器裡面新增一個方法，名為：greet
+2 .接著我們在這個控制器裡面新增一個方法，名為：greet
 
 ```
 <?php
@@ -37,4 +37,8 @@ class TestController extends Controller
         echo 'Hello world';
     }
 }
+```
+3. 定義 route 執行內容到指定的 controller action
+```
+Route::get('greet', 'TestController@greet');
 ```
