@@ -12,7 +12,7 @@
 ```
 
 * [Laravel 使用 Redis](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8-Redis) 
->  * [安裝 pecl]()
+>  * [安裝 pecl](https://github.com/daniel-qa/Laravel/wiki/%E5%AE%89%E8%A3%9D-pecl)
 >  * [安裝 phpredis](https://github.com/daniel-qa/Laravel/wiki/%E5%AE%89%E8%A3%9D-phpredis)
 
 * [Laravel 使用資料庫](https://github.com/daniel-qa/Laravel/wiki/Laravel-%E4%BD%BF%E7%94%A8%E8%B3%87%E6%96%99%E5%BA%AB)
