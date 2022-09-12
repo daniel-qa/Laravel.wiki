@@ -8,6 +8,11 @@ pecl install redis
 安裝完成後， add "extension=redis.so" to php.ini
 
 
+* 重啟 php 7.4
+```
+/etc/init.d/php7.4-fpm restart
+```
+
 
 ***
 * ps PHP 使用 igbinary 取代 serializer
