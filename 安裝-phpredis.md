@@ -5,7 +5,11 @@ To pull latest stable released version, from [pecl](https://pecl.php.net/package
 ```
 pecl install redis
 ```
+安裝完成後， add "extension=redis.so" to php.ini
 
+
+
+***
 * ps PHP 使用 igbinary 取代 serializer
 
 https://blog.longwin.com.tw/2017/10/php-igbinary-replace-serializer-2017/
