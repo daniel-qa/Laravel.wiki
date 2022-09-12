@@ -14,5 +14,5 @@ sudo update-alternatives --set phpize /usr/bin/phpize7.4
 sudo update-alternatives --set php-config /usr/bin/php-config7.4
 ```
 
-# docker-php-ext-install
+### docker-php-ext-install
 https://github.com/docker-library/php/blob/master/docker-php-ext-install
