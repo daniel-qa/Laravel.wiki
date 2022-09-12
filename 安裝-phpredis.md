@@ -13,7 +13,7 @@ pickle install redis
 ```
 /etc/init.d/php7.4-fpm restart
 ```
-
+* 用 phpinfo 檢查是否有 redis 的版本
 
 
 
