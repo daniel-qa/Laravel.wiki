@@ -1,6 +1,6 @@
 # 安裝 pecl
 
-* apt install php7.4-dev  
+* apt install php7.4-dev  ( 要指明 php 版本)
 ```
 sudo apt-get install php7.4-dev php-pear autoconf automake libtool  -y 
 
