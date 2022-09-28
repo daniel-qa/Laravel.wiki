@@ -5,6 +5,8 @@
 php artisan list, 可列出可用指令
 
 ```
+php artisan storage:link 
+
 
 * 查詢指令  
 ```
