@@ -1,3 +1,8 @@
+* composer 安裝套件
+```
+composer require intervention/image
+composer update
+```
 * [安裝 重點](https://github.com/daniel-qa/Laravel/wiki/%E5%AE%89%E8%A3%9D-%E9%87%8D%E9%BB%9E)
 * [Deployment](https://github.com/daniel-qa/Laravel/wiki/Deployment)
 * [路由](https://github.com/daniel-qa/Laravel/wiki/%E8%B7%AF%E7%94%B1)
