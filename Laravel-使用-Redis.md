@@ -4,6 +4,11 @@ https://vocus.cc/article/625ba2bdfd89780001a72207
 ```
 docker-compose exec redis redis-cli ping
 ```
+*.env 文件中设置 REDIS_HOST 变量。将其设置为 redis 容器的名称：
+```
+REDIS_HOST=redis
+```
+
 # Laravel 使用 Redis
 
 在laravel中有 phpredis與 predis兩種可以選擇，
