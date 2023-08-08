@@ -1,5 +1,9 @@
 https://vocus.cc/article/625ba2bdfd89780001a72207
 
+* 验证 laradock redis 服务是否正常：
+```
+docker-compose exec redis redis-cli ping
+```
 # Laravel 使用 Redis
 
 在laravel中有 phpredis與 predis兩種可以選擇，
