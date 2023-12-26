@@ -23,4 +23,12 @@ mix.options({
 ## 如果你**使用 Laradock 作為開發環境，你仍然可以調整 Laravel Mix 的設定，但是配置文件的位置可能會有所不同**。
 
 
+在 Laradock 中，Laravel 專案應該是掛載到容器中的一個目錄，通常是 **/var/www** 或者類似的目錄。
 
+在這個 Laravel 專案目錄中，你應該能夠找到 **webpack.mix.js** 文件，**這是 Laravel Mix 的配置文件**。
+
+你可以在這個 webpack.mix.js 文件中找到 Mix 的相關設定，並根據之前提到的方式，添加或調整相應的選項，比如調整輪詢間隔。
+
+在 Laradock 中運行 Laravel 專案時，修改 webpack.mix.js 中的選項後，你可能需要重新啟動 Mix 或者重新構建前端資源，具體操作取決於你的項目設定和工作流程。
+
+如果你在 Laradock 中無法找到 webpack.mix.js 文件，請確認你的 Laravel 專案是否正確地映射到了 Laradock 容器中，有時配置可能會根據個人需求或團隊慣例進行更改。
