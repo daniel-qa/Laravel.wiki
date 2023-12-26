@@ -34,11 +34,40 @@ mix.options({
 如果你在 Laradock 中無法找到 webpack.mix.js 文件，請確認你的 Laravel 專案是否正確地映射到了 Laradock 容器中，有時配置可能會根據個人需求或團隊慣例進行更改。
 
 ***
+你可以將設置輪詢間隔的部分整合到你提供的設定檔中，具體來說，可以這樣做：
 
 ```
-mix.options({
-    // 其他的 Mix 選項...
+const mix = require('laravel-mix');
 
+mix.webpackConfig({
+    // ...其他設定...
+
+    module: {
+        rules: [
+            {
+                test: /\.vue$/,
+                loader: 'vue-loader',
+                exclude: /bower_components/,
+                options: {
+                    loaders: Config.extractVueStyles ? {
+                        // ...其他 loader 配置...
+                    } : {
+                        // ...其他 loader 配置...
+                    },
+                    postcss: Config.postCss,
+                    preLoaders: Config.vue.preLoaders,
+                    postLoaders: Config.vue.postLoaders,
+                    esModule: Config.vue.esModule
+                }
+            },
+            // ...其他規則...
+        ]
+    },
+    // ...其他設定...
+});
+
+// 在設定檔的最後加入這段代碼來設置輪詢間隔
+mix.options({
     watchOptions: {
         poll: 1000, // 設置輪詢間隔為 1 秒
     },
