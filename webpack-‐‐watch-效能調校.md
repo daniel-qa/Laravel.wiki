@@ -32,3 +32,15 @@ mix.options({
 在 Laradock 中運行 Laravel 專案時，修改 webpack.mix.js 中的選項後，你可能需要重新啟動 Mix 或者重新構建前端資源，具體操作取決於你的項目設定和工作流程。
 
 如果你在 Laradock 中無法找到 webpack.mix.js 文件，請確認你的 Laravel 專案是否正確地映射到了 Laradock 容器中，有時配置可能會根據個人需求或團隊慣例進行更改。
+
+***
+
+```
+mix.options({
+    // 其他的 Mix 選項...
+
+    watchOptions: {
+        poll: 1000, // 設置輪詢間隔為 1 秒
+    },
+});
+```
